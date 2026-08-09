@@ -1,3 +1,5 @@
+
+
 # Java Yopmail Reader
 #### What is Yopmail?
 [Yopmail][YOPmail] *(Your Own Protection mail)* is a temporary e-mail service. They keep a message up for 8 days. [From wikia.com][YOPmail wikia.com]
@@ -21,6 +23,7 @@ import java.io.IOException;
 import java.util.List;
 
 import com.AngelBarreraSanchez.Yopmail.Domain.Mail;
+import com.AngelBarreraSanchez.Yopmail.YopmailReader;
 
 public class Example {
 	
@@ -79,4 +82,3 @@ I will wait your pull requests :)
    [YOPmail wikia.com]: <http://spam.wikia.com/wiki/YOPmail>
    [YOPmail]: <http://yopmail.com/>
    [singletonwiki]: <https://en.wikipedia.org/wiki/Singleton_pattern>
-
